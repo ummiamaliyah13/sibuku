@@ -1,0 +1,6 @@
+{
+  "name": "SIBUKU — Sistem Informasi Buku Tamu Pondok Pesantren",
+  "description": "Sistem informasi buku tamu digital pondok pesantren untuk mencatat kedatangan, memantau tamu aktif, mencatat kepulangan, dan menyusun laporan kunjungan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
